@@ -1,0 +1,1 @@
+"""Invitation Mixer desktop app."""
